@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="housekeeperGradient" x1="8" y1="27.5" x2="24.8" y2="5.5" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#6782F4" />
+            <stop offset="1" stop-color="#2554D8" />
+        </linearGradient>
+    </defs>
+    <path d="M14.18 6.04C15.27 5.27 16.73 5.27 17.82 6.04L27.72 13.08C29.33 14.22 28.52 16.76 26.54 16.76H24.78V24.44C24.78 26.41 23.19 28 21.22 28H10.78C8.81 28 7.22 26.41 7.22 24.44V16.76H5.46C3.48 16.76 2.67 14.22 4.28 13.08L14.18 6.04Z" fill="url(#housekeeperGradient)" />
+    <circle cx="11.95" cy="15.28" r="1.24" fill="white" />
+    <circle cx="20.05" cy="15.28" r="1.24" fill="white" />
+    <path d="M11 20C12.5 22 14 22.5 16 22.5C18 22.5 19.5 22 21 20" stroke="white" stroke-width="1.7" stroke-linecap="round" />
+</svg>
